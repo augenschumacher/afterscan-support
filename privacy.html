@@ -3,211 +3,242 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Datenschutzerklärung für die iPhone- und iPad-App AfterScan.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Wie AfterScan Dokumente, Unterschriften und Text auf deinem Gerät verarbeitet. Informationen zum Löschen, zum Support, zur Website und zu deinen Rechten.">
   <meta name="robots" content="noindex,follow">
   <title>Datenschutz – AfterScan</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="canonical" href="https://augenschumacher.github.io/afterscan-support/privacy.html">
+  <link rel="stylesheet" href="afterscan.css">
 </head>
-<body>
-  <div class="site-shell">
-    <main>
-      <header class="site-header">
-        <p class="eyebrow">AfterScan · Stand: 26. Juli 2026</p>
+<body id="oben">
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="bar wrap">
+    <a class="brand" href="./">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#0059ce"/>
+        <path d="M6 11V8a2 2 0 0 1 2-2h3m10 0h3a2 2 0 0 1 2 2v3M6 21v3a2 2 0 0 0 2 2h3m10 0h3a2 2 0 0 0 2-2v-3" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        <path d="M4 16h24" stroke="#ffd160" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      AfterScan
+    </a>
+    <nav aria-label="Hauptmenü">
+      <a href="./">Hilfe</a>
+      <a href="privacy.html" aria-current="page">Datenschutz</a>
+      <a href="impressum.html">Impressum</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <header class="intro">
+      <div>
+        <p class="label">AfterScan · Rechtliche Angaben vom 26. Juli 2026</p>
         <h1>Datenschutz</h1>
-        <p class="lead">Was AfterScan verarbeitet – und was nicht.</p>
-      </header>
+        <p class="lead">Hier erfährst du, was AfterScan auf deinem Gerät speichert und welche Daten beim Teilen, bei einer Supportanfrage oder beim Aufruf dieser Website anfallen.</p>
+      </div>
+      <svg class="scan" viewBox="0 0 224 176" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="paper" x1="0%" y1="0%" x2="95%" y2="100%">
+            <stop stop-color="#43d5f7"/>
+            <stop offset=".6" stop-color="#1365dd"/>
+            <stop offset="1" stop-color="#4f46d6"/>
+          </linearGradient>
+        </defs>
+        <rect x="51" y="23" width="103" height="135" rx="12" transform="rotate(-13 102 90)" fill="url(#paper)"/>
+        <g transform="rotate(6 128 86)">
+          <rect x="74" y="17" width="104" height="134" rx="12" fill="white" stroke="#ccdafa" stroke-width="1.5"/>
+          <path d="M93 39h35" stroke="#125bd2" stroke-width="6" stroke-linecap="round"/>
+          <path d="M93 58h64M93 69h64M93 80h64M93 91h41" stroke="#c4d2ec" stroke-width="4" stroke-linecap="round"/>
+          <path d="M114 127c13-12 21-32 14-29-8 3-17 37-8 34 8-2 16-23 13-21-3 3-5 19 0 16 6-4 9-17 9-12s-2 10 5 7l13-4" stroke="#4946cc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <path d="M23 32V20a10 10 0 0 1 10-10h12m134 0h12a10 10 0 0 1 10 10v12M23 144v12a10 10 0 0 0 10 10h12m134 0h12a10 10 0 0 0 10-10v-12" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        <path d="M9 99h206" stroke="#ffaa21" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+    </header>
 
-      <section class="card notice" aria-labelledby="kurzfassung">
-        <h2 id="kurzfassung">Kurzfassung</h2>
-        <p>
-          AfterScan verarbeitet Dokumente, Kamerabilder, erkannten Text und Signaturen lokal
-          auf dem Gerät. Die App enthält keine Werbung, kein Tracking, keine Analyse-SDKs,
-          kein Benutzerkonto und keine eigene Serverübertragung. Dokumente verlassen das
-          Gerät nur, wenn du selbst exportierst oder eine Teilen-Funktion verwendest.
-        </p>
-      </section>
-
-      <section aria-labelledby="app-verarbeitung">
-        <h2 id="app-verarbeitung">1. Verarbeitung in der App</h2>
-        <p>Je nach Nutzung verarbeitet AfterScan lokal:</p>
+    <div class="columns">
+      <nav class="contents" aria-label="Auf dieser Seite">
+        <p class="label">Auf dieser Seite</p>
         <ul>
-          <li>mit der Kamera aufgenommene Dokumentbilder,</li>
-          <li>über den System-Fotopicker ausgewählte Bilder,</li>
-          <li>aus der Dateien-App ausgewählte PDF- und Bilddateien,</li>
-          <li>Dokumentkanten, zugeschnittene Seiten und gewählte Bildfilter,</li>
-          <li>mit Apples Vision-Framework auf dem Gerät erkannten Text,</li>
-          <li>gezeichnete oder importierte Signaturbilder sowie</li>
-          <li>lokale Arbeitsstände, Miniaturbilder und Exporte.</li>
+          <li><a href="#kurzfassung">Kurzfassung</a></li>
+          <li><a href="#app-verarbeitung">Daten und Berechtigungen</a></li>
+          <li><a href="#speicherung">Speichern und Löschen</a></li>
+          <li><a href="#tracking">Tracking und Analyse</a></li>
+          <li><a href="#email-support">Support per E-Mail</a></li>
+          <li><a href="#hosting">Hosting und Drittländer</a></li>
+          <li><a href="#rechte">Rechte und Kontakt</a></li>
         </ul>
-        <p>
-          Diese Inhalte werden ausschließlich für die gewählten App-Funktionen verarbeitet.
-          Sie werden nicht automatisch an den Anbieter der App oder an eigene Server übertragen.
-        </p>
-      </section>
-
-      <section aria-labelledby="systemzugriffe">
-        <h2 id="systemzugriffe">2. Berechtigungen und Systemzugriffe</h2>
-        <h3>Kamera</h3>
-        <p>
-          Der Kamerazugriff wird nur angefragt, wenn du die Aufnahmefunktion verwendest.
-          Die Berechtigung kann jederzeit in den iOS-Einstellungen geändert werden.
-        </p>
-        <h3>Fotos und Dateien</h3>
-        <p>
-          AfterScan verwendet die systemeigenen Auswahloberflächen von iOS und erhält nur
-          Zugriff auf die Bilder oder Dateien, die du ausdrücklich auswählst.
-        </p>
-        <h3>Teilen und Export</h3>
-        <p>
-          Erst nach deiner Auswahl im iOS-Teilen-Menü wird ein Export an das gewählte Ziel
-          übergeben. Für die weitere Verarbeitung gelten die Bedingungen des jeweiligen
-          Drittanbieters.
-        </p>
-      </section>
-
-      <section aria-labelledby="speicherung">
-        <h2 id="speicherung">3. Speicherung und Löschung</h2>
-        <p>
-          Arbeitsdokumente und gespeicherte Signaturen liegen im geschützten App-Speicher.
-          Der letzte Arbeitsstand wird lokal gespeichert, damit eine unterbrochene Sitzung
-          wiederhergestellt werden kann. Arbeitsdateien sind als nicht zu sichernde
-          Arbeitsdaten gekennzeichnet.
-        </p>
-        <p>
-          Seiten und Signaturen können in der App gelöscht werden. Durch das Löschen der App
-          entfernt iOS den zugehörigen App-Speicher. Bereits exportierte Dateien müssen dort
-          gelöscht werden, wo sie gespeichert oder geteilt wurden.
-        </p>
-      </section>
-
-      <section aria-labelledby="tracking">
-        <h2 id="tracking">4. Tracking, Werbung und Analyse</h2>
-        <p>
-          AfterScan verwendet keine Tracking-Technologien, Werbenetzwerke oder Analyse-SDKs
-          und führt kein geräte- oder appübergreifendes Tracking durch. Das mit der App
-          ausgelieferte Apple Privacy Manifest erklärt keine Datenerhebung und kein Tracking.
-        </p>
-        <p>
-          Apple kann unabhängig davon Diagnose- oder App-Store-Daten entsprechend den
-          Geräteeinstellungen und den eigenen Datenschutzbedingungen verarbeiten.
-        </p>
-      </section>
-
-      <section aria-labelledby="email-support">
-        <h2 id="email-support">5. Support per E-Mail</h2>
-        <p>
-          Wenn du den Support kontaktierst, werden die freiwillig übermittelten Angaben wie
-          E-Mail-Adresse, Absendername, Betreff, Nachrichteninhalt, Zeitpunkt und mögliche
-          Anhänge ausschließlich zur Bearbeitung der Anfrage und für Rückfragen verwendet.
-        </p>
-        <p>
-          Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. b DSGVO, soweit die Anfrage die Nutzung
-          der App oder ein Vertragsverhältnis betrifft. In anderen Fällen beruht die
-          Verarbeitung auf dem berechtigten Interesse an der Beantwortung von Anfragen nach
-          Art. 6 Abs. 1 Buchst. f DSGVO. Die Daten werden gelöscht, sobald die Anfrage erledigt
-          ist und keine gesetzlichen Aufbewahrungspflichten oder Rechtsansprüche entgegenstehen.
-        </p>
-        <p>
-          Die veröffentlichte Kontaktadresse wird über Apple iCloud bereitgestellt und an das
-          hinterlegte Support-Postfach weitergeleitet. Dabei verarbeitet Apple die für
-          Bereitstellung und Weiterleitung erforderlichen E-Mail- und Verbindungsdaten. Für
-          Personen im Europäischen Wirtschaftsraum ist nach Angaben von Apple die Apple
-          Distribution International Limited, Hollyhill Industrial Estate, Hollyhill, Cork,
-          Irland, verantwortlich. Weitere Informationen enthält die
-          <a href="https://www.apple.com/de/legal/privacy/de-ww/">Apple-Datenschutzrichtlinie</a>.
-        </p>
-        <p>
-          Das weitergeleitete Support-Postfach wird bei GMX, einem Dienst der 1&amp;1 Mail &amp;
-          Media GmbH, Zweigniederlassung Karlsruhe, Brauerstraße 48, 76135 Karlsruhe,
-          Deutschland, betrieben. Nach Angaben von GMX werden E-Mails und Dateien in deutschen
-          Rechenzentren gespeichert. Weitere Informationen enthalten die
-          <a href="https://agb-server.gmx.net/datenschutz">GMX-Datenschutzhinweise</a>.
-        </p>
-      </section>
-
-      <section aria-labelledby="hosting">
-        <h2 id="hosting">6. Hosting dieser Webseite</h2>
-        <p>
-          Diese Seiten werden über GitHub Pages bereitgestellt. Beim Aufruf verbindet sich
-          der Browser direkt mit GitHub. Dabei können insbesondere IP-Adresse, Zeitpunkt,
-          aufgerufene Adresse, Referrer sowie Browser- und Geräteinformationen verarbeitet
-          werden, um die Seite auszuliefern und den Dienst zu schützen.
-        </p>
-        <p>
-          Die Bereitstellung beruht auf dem berechtigten Interesse, Support- und
-          Datenschutzinformationen anzubieten, Art. 6 Abs. 1 Buchst. f DSGVO. Anbieter des
-          Hostings sind je nach Verarbeitung GitHub B.V., Prins Bernhardplein 200,
-          1097 JB Amsterdam, Niederlande, und GitHub, Inc., 88 Colin P. Kelly Jr. Street,
-          San Francisco, CA 94107, USA. Weitere Angaben enthält die
-          <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">GitHub-Datenschutzerklärung</a>.
-        </p>
-        <p>
-          Auf den AfterScan-Seiten sind keine eigenen Analyse-, Werbe- oder Tracking-Skripte
-          eingebunden.
-        </p>
-      </section>
-
-      <section aria-labelledby="drittlaender">
-        <h2 id="drittlaender">7. Übermittlungen in Drittländer</h2>
-        <p>
-          Dokumente, Scans, OCR-Ergebnisse und Signaturen werden von der App nicht automatisch
-          übertragen. Eine Weitergabe kann nur erfolgen, wenn du beim Export selbst einen
-          externen Dienst auswählst. Beim Aufruf dieser Webseite können technische
-          Verbindungsdaten durch GitHub auch außerhalb des Europäischen Wirtschaftsraums
-          verarbeitet werden. GitHub beschreibt dafür verwendete Garantien in der oben
-          verlinkten Datenschutzerklärung.
-        </p>
-      </section>
-
-      <section aria-labelledby="rechte">
-        <h2 id="rechte">8. Deine Rechte</h2>
-        <p>
-          Soweit bei einer Supportanfrage oder über diese Webseite personenbezogene Daten
-          verarbeitet werden, bestehen nach den gesetzlichen Voraussetzungen insbesondere
-          Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung,
-          Datenübertragbarkeit und Widerspruch. Eine Einwilligung kann jederzeit mit Wirkung
-          für die Zukunft widerrufen werden.
-        </p>
-        <p>
-          Datenschutzanfragen können an
-          <a href="mailto:kobalt-schwebt-5c@icloud.com">kobalt-schwebt-5c@icloud.com</a>
-          gerichtet werden. Außerdem besteht ein Beschwerderecht bei einer
-          Datenschutzaufsichtsbehörde, insbesondere beim
-          <a href="https://www.baden-wuerttemberg.datenschutz.de/beschwerde/">Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg</a>.
-        </p>
-      </section>
-
-      <section aria-labelledby="verantwortlicher">
-        <h2 id="verantwortlicher">9. Verantwortlicher</h2>
-        <div class="legal-panel">
-          <address>
-            Fabio Schumacher<br>
-            Geißeichstraße 31<br>
-            70197 Stuttgart<br>
-            Deutschland<br>
-            E-Mail: <a href="mailto:kobalt-schwebt-5c@icloud.com">kobalt-schwebt-5c@icloud.com</a>
-          </address>
-        </div>
-      </section>
-
-      <section aria-labelledby="weitere-hinweise">
-        <h2 id="weitere-hinweise">10. Weitere Hinweise</h2>
-        <p>
-          AfterScan richtet sich nicht gezielt an Kinder und erhebt wissentlich keine
-          personenbezogenen Daten von Kindern über eigene Server. Diese Erklärung wird
-          angepasst, wenn sich Funktionen, Datenverarbeitung oder rechtliche Anforderungen
-          ändern. Die aktuelle Fassung wird auf dieser Seite veröffentlicht.
-        </p>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <p>AfterScan · Datenschutz</p>
-      <nav aria-label="Rechtliches und Hilfe">
-        <a href="./">Support</a>
-        <a href="impressum.html">Impressum</a>
       </nav>
-    </footer>
-  </div>
+
+      <div id="inhalt" tabindex="-1">
+        <section class="note" aria-labelledby="kurzfassung">
+          <h2 id="kurzfassung">Kurzfassung</h2>
+          <p>AfterScan verarbeitet Dokumente, Kamerabilder, erkannten Text und Signaturen lokal auf deinem Gerät. Die App enthält keine Werbung, kein Tracking, keine Analyse-SDKs und kein Benutzerkonto. Sie überträgt deine Dokumente nicht an eigene Server. Du bestimmst, ob und wohin du Inhalte exportierst, kopierst oder teilst.</p>
+        </section>
+
+        <section aria-labelledby="app-verarbeitung">
+          <h2 id="app-verarbeitung">1. Verarbeitung in der App</h2>
+          <p>Je nach gewählter Funktion verarbeitet AfterScan die folgenden Inhalte auf deinem Gerät.</p>
+          <ul>
+            <li>Dokumente, die du mit der Kamera aufnimmst, sowie ausdrücklich ausgewählte Fotos, Bilddateien und PDFs. Beim PDF-Import entsteht aus jeder Seite ein Bild.</li>
+            <li>Dokumentkanten, zugeschnittene Seiten, Filter, Seitenreihenfolge und Miniaturbilder.</li>
+            <li>Text, den Apples Vision-Framework auf dem Gerät erkennt. Ab Version 1.1 erfolgt auch die Suche in diesem Text auf dem Gerät.</li>
+            <li>Unterschriften, die du zeichnest oder als Bild importierst, und von dir gespeicherte Vorlagen.</li>
+            <li>Den Entwurf und die für den Export gewählten Seiten, Dateinamen und Ausgabeformate.</li>
+          </ul>
+          <p>Ab Version 1.1 kannst du auf der leeren Startseite ein fiktives Beispieldokument öffnen. Es wird wie ein importiertes Dokument als lokaler Entwurf behandelt.</p>
+          <p>Diese Inhalte werden ausschließlich für die gewählten App-Funktionen verarbeitet. Sie werden nicht automatisch an den Anbieter der App oder an eigene Server übertragen.</p>
+        </section>
+
+        <section aria-labelledby="systemzugriffe">
+          <h2 id="systemzugriffe">2. Berechtigungen und Systemzugriffe</h2>
+          <h3>Kamera</h3>
+          <p>AfterScan fragt erst nach dem Kamerazugriff, wenn du die Aufnahmefunktion verwendest. Du kannst die Berechtigung jederzeit in den Einstellungen deines Geräts ändern.</p>
+          <h3>Fotos und Dateien</h3>
+          <p>Du wählst Bilder und Dateien über die Systemdialoge von iOS oder iPadOS aus. AfterScan erhält nur Zugriff auf die Bilder und Dateien, die du ausdrücklich auswählst.</p>
+          <h3>Zwischenablage</h3>
+          <p>Wenn du ab Version 1.1 im erkannten Text die Kopiertaste für eine Seite oder den gesamten Text verwendest, legt AfterScan den entsprechenden Text in der lokalen Zwischenablage ab. Du kannst ihn anschließend in anderen Apps einfügen.</p>
+          <h3>Teilen und Export</h3>
+          <p>AfterScan bereitet vor dem Teilen vorübergehend Dateien auf deinem Gerät vor. Ein durchsuchbares PDF enthält neben den Seitenbildern auch den erkannten Text. Prüfe deshalb, welche Seiten und welches Format du ausgewählt hast.</p>
+          <p>Erst nach deiner Auswahl im Teilen-Menü wird der Export an das gewählte Ziel übergeben. Für die weitere Verarbeitung gelten die Bedingungen des jeweiligen Drittanbieters.</p>
+        </section>
+
+        <section aria-labelledby="speicherung">
+          <h2 id="speicherung">3. Speicherung und Löschung</h2>
+          <p>Der letzte Arbeitsstand und deine Signaturvorlagen liegen im geschützten App-Speicher. AfterScan kennzeichnet die zugehörigen Verzeichnisse für das Betriebssystem als von der Gerätesicherung ausgeschlossen. Ist der geschützte Speicher gesperrt, versucht AfterScan ab Version 1.1 nach dem Entsperren erneut, auf den Entwurf zuzugreifen.</p>
+          <p>Du kannst einzelne Seiten oder den gesamten Entwurf löschen. Ab Version 1.1 entfernst du den Entwurf über „Neues Dokument“ und „Entwurf löschen“. Gespeicherte Signaturvorlagen bleiben dabei erhalten. Du kannst sie im Signaturfenster einzeln löschen. Bereits eingefügte Unterschriften sind Teil der jeweiligen Seite.</p>
+          <p>Nach dem Schließen des Teilen-Menüs und beim nächsten Start löscht AfterScan die eigenen temporären Exportdateien. Wenn du die App löschst, entfernt das System den zugehörigen App-Speicher. Exportierte Dateien und anderweitig gespeicherte Kopien musst du dort löschen, wo du sie abgelegt oder geteilt hast.</p>
+        </section>
+
+        <section aria-labelledby="tracking">
+          <h2 id="tracking">4. Tracking, Werbung und Analyse</h2>
+          <p>
+            AfterScan verwendet keine Tracking-Technologien, Werbenetzwerke oder Analyse-SDKs
+            und führt kein geräte- oder appübergreifendes Tracking durch. Das mit der App
+            ausgelieferte Apple Privacy Manifest erklärt keine Datenerhebung und kein Tracking.
+          </p>
+          <p>
+            Apple kann unabhängig davon Diagnose- oder App-Store-Daten entsprechend den
+            Geräteeinstellungen und den eigenen Datenschutzbedingungen verarbeiten.
+          </p>
+        </section>
+
+        <section aria-labelledby="email-support">
+          <h2 id="email-support">5. Support per E-Mail</h2>
+          <p>
+            Wenn du den Support kontaktierst, werden die freiwillig übermittelten Angaben wie
+            E-Mail-Adresse, Absendername, Betreff, Nachrichteninhalt, Zeitpunkt und mögliche
+            Anhänge ausschließlich zur Bearbeitung der Anfrage und für Rückfragen verwendet.
+          </p>
+          <p>
+            Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. b DSGVO, soweit die Anfrage die Nutzung
+            der App oder ein Vertragsverhältnis betrifft. In anderen Fällen beruht die
+            Verarbeitung auf dem berechtigten Interesse an der Beantwortung von Anfragen nach
+            Art. 6 Abs. 1 Buchst. f DSGVO. Die Daten werden gelöscht, sobald die Anfrage erledigt
+            ist und keine gesetzlichen Aufbewahrungspflichten oder Rechtsansprüche entgegenstehen.
+          </p>
+          <p>
+            Die veröffentlichte Kontaktadresse wird über Apple iCloud bereitgestellt und an das
+            hinterlegte Support-Postfach weitergeleitet. Dabei verarbeitet Apple die für
+            Bereitstellung und Weiterleitung erforderlichen E-Mail- und Verbindungsdaten. Für
+            Personen im Europäischen Wirtschaftsraum ist nach Angaben von Apple die Apple
+            Distribution International Limited, Hollyhill Industrial Estate, Hollyhill, Cork,
+            Irland, verantwortlich. Weitere Informationen enthält die
+            <a href="https://www.apple.com/de/legal/privacy/de-ww/">Apple-Datenschutzrichtlinie</a>.
+          </p>
+          <p>
+            Das weitergeleitete Support-Postfach wird bei GMX, einem Dienst der 1&amp;1 Mail &amp;
+            Media GmbH, Zweigniederlassung Karlsruhe, Brauerstraße 48, 76135 Karlsruhe,
+            Deutschland, betrieben. Nach Angaben von GMX werden E-Mails und Dateien in deutschen
+            Rechenzentren gespeichert. Weitere Informationen enthalten die
+            <a href="https://agb-server.gmx.net/datenschutz">GMX-Datenschutzhinweise</a>.
+          </p>
+        </section>
+
+        <section aria-labelledby="hosting">
+          <h2 id="hosting">6. Hosting dieser Webseite</h2>
+          <p>
+            Diese Seiten werden über GitHub Pages bereitgestellt. Beim Aufruf verbindet sich
+            der Browser direkt mit GitHub. Dabei können insbesondere IP-Adresse, Zeitpunkt,
+            aufgerufene Adresse, Referrer sowie Browser- und Geräteinformationen verarbeitet
+            werden, um die Seite auszuliefern und den Dienst zu schützen.
+          </p>
+          <p>
+            Die Bereitstellung beruht auf dem berechtigten Interesse, Support- und
+            Datenschutzinformationen anzubieten, Art. 6 Abs. 1 Buchst. f DSGVO. Anbieter des
+            Hostings sind je nach Verarbeitung GitHub B.V., Prins Bernhardplein 200,
+            1097 JB Amsterdam, Niederlande, und GitHub, Inc., 88 Colin P. Kelly Jr. Street,
+            San Francisco, CA 94107, USA. Weitere Angaben enthält die
+            <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">GitHub-Datenschutzerklärung</a>.
+          </p>
+          <p>
+            Auf den AfterScan-Seiten sind keine eigenen Analyse-, Werbe- oder Tracking-Skripte
+            eingebunden.
+          </p>
+        </section>
+
+        <section aria-labelledby="drittlaender">
+          <h2 id="drittlaender">7. Übermittlungen in Drittländer</h2>
+          <p>
+            Dokumente, Scans, OCR-Ergebnisse und Signaturen werden von der App nicht automatisch
+            übertragen. Eine Weitergabe kann nur erfolgen, wenn du beim Export selbst einen
+            externen Dienst auswählst. Beim Aufruf dieser Webseite können technische
+            Verbindungsdaten durch GitHub auch außerhalb des Europäischen Wirtschaftsraums
+            verarbeitet werden. GitHub beschreibt dafür verwendete Garantien in der oben
+            verlinkten Datenschutzerklärung.
+          </p>
+        </section>
+
+        <section aria-labelledby="rechte">
+          <h2 id="rechte">8. Deine Rechte</h2>
+          <p>
+            Soweit bei einer Supportanfrage oder über diese Webseite personenbezogene Daten
+            verarbeitet werden, bestehen nach den gesetzlichen Voraussetzungen insbesondere
+            Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung,
+            Datenübertragbarkeit und Widerspruch. Eine Einwilligung kann jederzeit mit Wirkung
+            für die Zukunft widerrufen werden.
+          </p>
+          <p>
+            Datenschutzanfragen können an
+            <a href="mailto:kobalt-schwebt-5c@icloud.com">kobalt-schwebt-5c@icloud.com</a>
+            gerichtet werden. Außerdem besteht ein Beschwerderecht bei einer
+            Datenschutzaufsichtsbehörde, insbesondere beim
+            <a href="https://www.baden-wuerttemberg.datenschutz.de/beschwerde/">Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg</a>.
+          </p>
+        </section>
+
+        <section aria-labelledby="verantwortlicher">
+          <h2 id="verantwortlicher">9. Verantwortlicher</h2>
+          <div class="legal-panel">
+            <address>
+              Fabio Schumacher<br>
+              Geißeichstraße 31<br>
+              70197 Stuttgart<br>
+              Deutschland<br>
+              E-Mail: <a href="mailto:kobalt-schwebt-5c@icloud.com">kobalt-schwebt-5c@icloud.com</a>
+            </address>
+          </div>
+        </section>
+
+        <section aria-labelledby="weitere-hinweise">
+          <h2 id="weitere-hinweise">10. Weitere Hinweise</h2>
+          <p>
+            AfterScan richtet sich nicht gezielt an Kinder und erhebt wissentlich keine
+            personenbezogenen Daten von Kindern über eigene Server. Diese Erklärung wird
+            angepasst, wenn sich Funktionen, Datenverarbeitung oder rechtliche Anforderungen
+            ändern. Die aktuelle Fassung wird auf dieser Seite veröffentlicht.
+          </p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bar wrap">
+    <a href="#oben">Nach oben ↑</a>
+    <nav aria-label="Hilfe und Rechtliches">
+      <a href="./">Hilfe</a>
+      <a href="privacy.html">Datenschutz</a>
+      <a href="impressum.html">Impressum</a>
+    </nav>
+  </footer>
 </body>
 </html>

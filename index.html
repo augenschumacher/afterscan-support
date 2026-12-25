@@ -3,119 +3,169 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Hilfe und häufige Lösungen für die Dokumentenscanner-App AfterScan auf iPhone und iPad.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="So scannst du mit AfterScan, ergänzt eine Unterschrift und exportierst ausgewählte Seiten. Hilfe zu Kamera, PDF, Texterkennung und lokalem Entwurf.">
   <title>AfterScan – Hilfe und Support</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="canonical" href="https://augenschumacher.github.io/afterscan-support/">
+  <link rel="stylesheet" href="afterscan.css">
 </head>
-<body>
-  <div class="site-shell">
-    <main>
-      <header class="site-header">
-        <p class="eyebrow">AfterScan für iPhone und iPad</p>
-        <h1>Hilfe, wenn etwas hakt.</h1>
-        <p class="lead">
-          Antworten zu Kamera, Import, Dokumentbearbeitung, Texterkennung,
-          Signaturen und Export.
-        </p>
-      </header>
+<body id="oben">
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="bar wrap">
+    <a class="brand" href="./">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#0059ce"/>
+        <path d="M6 11V8a2 2 0 0 1 2-2h3m10 0h3a2 2 0 0 1 2 2v3M6 21v3a2 2 0 0 0 2 2h3m10 0h3a2 2 0 0 0 2-2v-3" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        <path d="M4 16h24" stroke="#ffd160" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      AfterScan
+    </a>
+    <nav aria-label="Hauptmenü">
+      <a href="./" aria-current="page">Hilfe</a>
+      <a href="privacy.html">Datenschutz</a>
+      <a href="impressum.html">Impressum</a>
+    </nav>
+  </header>
 
-      <section class="card notice" aria-labelledby="lokal">
-        <h2 id="lokal">Deine Dokumente bleiben bei dir</h2>
-        <p>
-          AfterScan verarbeitet Scans, erkannten Text und Signaturen lokal auf dem Gerät.
-          Es gibt kein Benutzerkonto, keine Werbung und kein Tracking. Inhalte werden nur
-          weitergegeben, wenn du selbst exportierst oder das iOS-Teilen-Menü verwendest.
-        </p>
-      </section>
+  <main class="wrap">
+    <header class="intro">
+      <div>
+        <p class="label">Für iPhone und iPad · ab iOS 17 oder iPadOS 17</p>
+        <h1>Hilfe zu AfterScan</h1>
+        <p class="lead">Vom ersten Scan bis zur fertigen Datei. Mit dem Beispieldokument kannst du die Textsuche und den Seitenexport ohne eigene Unterlagen ausprobieren.</p>
+      </div>
+      <svg class="scan" viewBox="0 0 224 176" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="paper" x1="0%" y1="0%" x2="95%" y2="100%">
+            <stop stop-color="#43d5f7"/>
+            <stop offset=".6" stop-color="#1365dd"/>
+            <stop offset="1" stop-color="#4f46d6"/>
+          </linearGradient>
+        </defs>
+        <rect x="51" y="23" width="103" height="135" rx="12" transform="rotate(-13 102 90)" fill="url(#paper)"/>
+        <g transform="rotate(6 128 86)">
+          <rect x="74" y="17" width="104" height="134" rx="12" fill="white" stroke="#ccdafa" stroke-width="1.5"/>
+          <path d="M93 39h35" stroke="#125bd2" stroke-width="6" stroke-linecap="round"/>
+          <path d="M93 58h64M93 69h64M93 80h64M93 91h41" stroke="#c4d2ec" stroke-width="4" stroke-linecap="round"/>
+          <path d="M114 127c13-12 21-32 14-29-8 3-17 37-8 34 8-2 16-23 13-21-3 3-5 19 0 16 6-4 9-17 9-12s-2 10 5 7l13-4" stroke="#4946cc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <path d="M23 32V20a10 10 0 0 1 10-10h12m134 0h12a10 10 0 0 1 10 10v12M23 144v12a10 10 0 0 0 10 10h12m134 0h12a10 10 0 0 0 10-10v-12" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        <path d="M9 99h206" stroke="#ffaa21" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+    </header>
 
-      <section aria-labelledby="kurz-erklaert">
-        <h2 id="kurz-erklaert">Kurz erklärt</h2>
-        <p>
-          Mit AfterScan kannst du Papier über die Kamera erfassen oder vorhandene Fotos,
-          Bilder und PDFs importieren. Dokumentkanten lassen sich automatisch erkennen und
-          manuell korrigieren. Anschließend kannst du Seiten ordnen, verbessern, per OCR
-          durchsuchen, signieren und als Bild, Text oder PDF exportieren.
-        </p>
-      </section>
-
-      <section aria-labelledby="haeufige-fragen">
-        <h2 id="haeufige-fragen">Häufige Fragen</h2>
-        <div class="faq">
-          <details>
-            <summary>Die Kamera ist nicht verfügbar</summary>
-            <p>
-              Prüfe unter „Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Kamera“, ob
-              AfterScan auf die Kamera zugreifen darf. Auf dem Simulator und auf Geräten
-              ohne unterstützte Kamera kann die Aufnahmefunktion eingeschränkt sein.
-            </p>
-          </details>
-
-          <details>
-            <summary>Dokumentkanten werden nicht richtig erkannt</summary>
-            <p>
-              Lege das Dokument auf eine ebene, kontrastreiche Fläche, vermeide Spiegelungen
-              und sorge für gleichmäßiges Licht. Die vier Eckpunkte können vor dem Scannen
-              jederzeit von Hand korrigiert werden.
-            </p>
-          </details>
-
-          <details>
-            <summary>Die Texterkennung ist unvollständig</summary>
-            <p>
-              OCR hängt von Schärfe, Auflösung, Kontrast, Sprache und Seitenlayout ab.
-              Korrigiere zuerst die Dokumentkanten, probiere den Filter „Dokument“ oder
-              „S/W“ und starte die Texterkennung erneut.
-            </p>
-          </details>
-
-          <details>
-            <summary>Ein Import wird abgelehnt</summary>
-            <p>
-              AfterScan begrenzt eine einzelne Datei auf 250 MB und ein Arbeitsdokument auf
-              100 Seiten. Unterstützt werden PDF sowie gängige Bildformate wie JPEG, PNG,
-              HEIC/HEIF, TIFF, GIF und BMP.
-            </p>
-          </details>
-
-          <details>
-            <summary>Ein Export lässt sich nicht öffnen oder teilen</summary>
-            <p>
-              Prüfe den freien Gerätespeicher und versuche eine niedrigere Exportqualität.
-              Für ein durchsuchbares PDF muss die Texterkennung auf allen Seiten abgeschlossen
-              sein. Die Unterstützung mehrerer Bilddateien hängt auch von der Ziel-App ab.
-            </p>
-          </details>
-
-          <details>
-            <summary>Der letzte Arbeitsstand fehlt</summary>
-            <p>
-              AfterScan versucht den zuletzt lokal gespeicherten Arbeitsstand beim Start
-              wiederherzustellen. Nach einer App-Löschung, Speicherbereinigung oder beschädigten
-              lokalen Dateien ist das nicht immer möglich. Wichtige Dokumente solltest du nach
-              Abschluss in einen selbst gewählten Speicherort exportieren.
-            </p>
-          </details>
-        </div>
-      </section>
-
-      <section aria-labelledby="kontakt">
-        <h2 id="kontakt">Noch eine Frage?</h2>
-        <p>
-          Nenne bei einer Anfrage möglichst App-Version, iOS-Version, Gerätemodell und die
-          Schritte bis zum Problem. Bitte sende keine vertraulichen Originaldokumente,
-          vollständigen Ausweiskopien oder ungeschwärzten personenbezogenen Unterlagen.
-        </p>
-        <a class="action" href="mailto:kobalt-schwebt-5c@icloud.com">Support kontaktieren</a>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <p>AfterScan · Hilfe und Support</p>
-      <nav aria-label="Rechtliches und Hilfe">
-        <a href="privacy.html">Datenschutz</a>
-        <a href="impressum.html">Impressum</a>
+    <div class="columns">
+      <nav class="contents" aria-label="Auf dieser Seite">
+        <p class="label">Auf dieser Seite</p>
+        <ul>
+          <li><a href="#kurz-erklaert">Erstes PDF erstellen</a></li>
+          <li><a href="#export">Seiten auswählen</a></li>
+          <li><a href="#text">Text finden</a></li>
+          <li><a href="#signatur">Unterschreiben</a></li>
+          <li><a href="#haeufige-fragen">Häufige Fragen</a></li>
+          <li><a href="#lokal">Datenschutz</a></li>
+          <li><a href="#kontakt">Support kontaktieren</a></li>
+        </ul>
       </nav>
-    </footer>
-  </div>
+
+      <div id="inhalt" tabindex="-1">
+        <section aria-labelledby="kurz-erklaert">
+          <h2 id="kurz-erklaert">Dein erstes PDF</h2>
+          <p>Die Schritte beziehen sich auf Version 1.1. In Version 1.0.1 heißen manche Tasten anders und einige Funktionen fehlen.</p>
+          <p>Tippe auf der leeren Startseite auf <strong>„Beispiel ausprobieren“</strong>. AfterScan öffnet ab Version 1.1 einen lokalen Entwurf mit einer Musterrechnung, einem Lieferschein und einem Begleitschreiben. Damit kannst du bei Schritt 2 einsteigen und das <a href="#neu">Beispiel später löschen</a>.</p>
+          <ol class="steps">
+            <li><strong>Seiten hinzufügen.</strong> Tippe auf „Dokument scannen“, „Fotos auswählen“ oder „Datei öffnen“. Über das Plus kannst du weitere Seiten aus einer anderen Quelle ergänzen.</li>
+            <li><strong>Ausschnitt prüfen.</strong> Ziehe die vier Ecken an den Papierrand. Möchtest du das ganze Bild behalten, wähle unter „Kanten“ die Option „Ganze Seite verwenden“. Vergleiche die Filter „Natürlich“, „Dokument“ und „S/W“.</li>
+            <li><strong>Reihenfolge festlegen.</strong> Wähle im Menü oben links „Seiten ordnen“. Verschiebe die Seiten und tippe auf „Fertig“.</li>
+            <li><strong>PDF sichern.</strong> Tippe oben rechts auf „Exportieren“. Gib einen Dateinamen ein, wähle „PDF“ und tippe auf „Teilen oder sichern“. Wähle im Teilen-Menü „In Dateien sichern“ und den gewünschten Ordner.</li>
+          </ol>
+          <p><strong>Beim Öffnen einer PDF-Datei</strong> übernimmt AfterScan jede Seite als Bild. Formularfelder lassen sich anschließend nicht mehr ausfüllen. Digitale Signaturen werden nicht übernommen. Bewahre die ursprüngliche PDF-Datei auf.</p>
+        </section>
+
+        <section aria-labelledby="export">
+          <h2 id="export">Nur bestimmte Seiten exportieren</h2>
+          <p>Öffne bei einem mehrseitigen Dokument „Exportieren“ und dann „Seiten“. Ab Version 1.1 kannst du dort „Alle“ oder „Aktuelle Seite“ wählen. Für eine eigene Auswahl tippe erst auf „Keine“ und dann auf die gewünschten Seiten.</p>
+          <p>Du kannst auch einen Bereich eingeben. Für die Rechnung und den Lieferschein im unveränderten Beispiel gib <strong>1–2</strong> ein und tippe unten auf „2 Seiten übernehmen“. Prüfe vor dem Teilen, ob neben „Seiten“ nun „1–2“ steht. Dein Entwurf behält alle drei Seiten.</p>
+          <dl>
+            <dt>PDF oder durchsuchbares PDF</dt>
+            <dd>Beide fassen die Auswahl in einer Datei zusammen. Beim durchsuchbaren PDF erkennt AfterScan den Text bei Bedarf automatisch. Du kannst ihn später im PDF suchen und auswählen.</dd>
+            <dt>Textdatei</dt>
+            <dd>Die Datei enthält den erkannten Text der gewählten Seiten. Bilder und die Anordnung auf der Seite entfallen.</dd>
+            <dt>Einzelne Bilder</dt>
+            <dd>Du erhältst pro ausgewählter Seite eine Bilddatei. AfterScan nummeriert die Auswahl fortlaufend. Mit dem Namen „Beispiel“ und dem Format JPG erhältst du „Beispiel-001.jpg“ und „Beispiel-002.jpg“.</dd>
+          </dl>
+        </section>
+
+        <section aria-labelledby="text">
+          <h2 id="text">Text suchen und kopieren</h2>
+          <p>Tippe auf „Text“. AfterScan erkennt den Inhalt direkt auf deinem Gerät. Ab Version 1.1 kannst du alle Seiten durchsuchen. Gib im Beispiel <strong>„Tischleuchte“</strong> ein. Neben jeder Seite steht die Zahl der Treffer, die Fundstellen sind farbig markiert. Mit „Seite 2 anzeigen“ springst du zum Lieferschein.</p>
+          <p>Vergleiche Zahlen, Namen und Beträge mit der Vorlage. Mit dem Kopiersymbol neben der Seitenzahl übernimmst du nur den Text dieser Seite. Mit „Gesamten Text kopieren“ kopierst du den Text aller Seiten.</p>
+        </section>
+
+        <section aria-labelledby="signatur">
+          <h2 id="signatur">Eine Unterschrift einfügen</h2>
+          <p>Öffne die richtige Seite und prüfe zuerst Ausschnitt, Ausrichtung und Filter. Tippe auf „Signatur“. Zeichne deine Unterschrift oder wähle „Aus Fotos“. Mit „Platzieren“ kannst du die Position und Größe anpassen. Tippe dann auf „Einfügen“.</p>
+          <p>Die Unterschrift wird als Bild eingefügt. „Für später speichern“ legt eine eigene Vorlage auf deinem Gerät ab. Mit „Signatur entfernen“ entfernst du nur die Unterschrift auf der aktuellen Seite. Die Vorlage kannst du im Signaturfenster separat löschen.</p>
+        </section>
+
+        <section aria-labelledby="haeufige-fragen">
+          <h2 id="haeufige-fragen">Häufige Fragen</h2>
+          <div class="faq">
+            <details>
+              <summary>Wie erlaube ich den Kamerazugriff?</summary>
+              <p>Öffne in den Einstellungen unter „Datenschutz &amp; Sicherheit“ den Punkt „Kamera“. Erlaube AfterScan den Zugriff. Du kannst auch ohne Kamerazugriff Fotos und Dateien auswählen.</p>
+            </details>
+            <details>
+              <summary>Warum wird eine Datei abgelehnt?</summary>
+              <p>Prüfe, ob die Datei höchstens 250 MB groß ist und das Dokument insgesamt höchstens 100 Seiten enthält. Bereits geöffnete Seiten zählen mit. Verwende eine PDF- oder Bilddatei, etwa JPEG, PNG oder HEIC. Für die meisten Vorlagen reichen beim Dateiimport 3200 Pixel. Bis zu 6400 Pixel sind für feine Details sinnvoll und benötigen mehr Speicher.</p>
+            </details>
+            <details>
+              <summary>Was tun, wenn Ränder oder Text fehlen?</summary>
+              <p>Lege das Papier auf eine ebene, kontrastreiche Fläche. Vermeide Schatten und Spiegelungen. Prüfe alle vier Ecken und drehe die Seite so, dass der Text aufrecht steht. Probiere „Dokument“ oder „S/W“ und tippe erneut auf „Text“. Die Erkennung ist auf Deutsch und Englisch eingestellt.</p>
+            </details>
+            <details>
+              <summary>Wie speichere ich einen Scan ohne erkennbaren Text?</summary>
+              <p>Wähle „PDF“ oder ein Bildformat. So kannst du auch Zeichnungen und Fotos exportieren. Für eine Textdatei oder ein durchsuchbares PDF muss AfterScan auf mindestens einer der gewählten Seiten Text erkennen.</p>
+            </details>
+            <details>
+              <summary>Die Datei ist zu groß oder lässt sich nicht teilen. Was hilft?</summary>
+              <p>Prüfe den freien Gerätespeicher und reduziere beim Export die Qualität. Falls die Ziel-App nur eine Datei annimmt, fasse die Seiten in einem PDF zusammen. Kontrolliere nach dem Speichern, ob alle benötigten Seiten gut lesbar sind.</p>
+            </details>
+            <details>
+              <summary>Wo ist mein letzter Entwurf?</summary>
+              <p>AfterScan versucht beim Start, den letzten lokalen Arbeitsstand zu öffnen. Wenn der Entwurf gerade nicht zugänglich ist, entsperre dein Gerät und kehre zu AfterScan zurück. Ab Version 1.1 versucht die App dann erneut, den Entwurf zu laden. Falls der Entwurf noch nicht vollständig gespeichert ist, lass die App geöffnet und prüfe den freien Speicher.</p>
+              <p>Beschädigte Arbeitsdateien oder das Löschen der App können eine Wiederherstellung verhindern. Exportiere wichtige Dokumente deshalb an einen Speicherort deiner Wahl.</p>
+            </details>
+            <details>
+              <summary id="neu">Wie lösche ich das Beispiel oder beginne ein neues Dokument?</summary>
+              <p>Falls du deine Arbeit behalten möchtest, sichere sie vorab über „Exportieren“. Öffne das Menü oben links. Wähle „Neues Dokument“ und bestätige mit „Entwurf löschen“. Diese Funktion gibt es ab Version 1.1. Dabei verlierst du die Seiten und Bearbeitungen des Entwurfs. Exportierte Dateien und gespeicherte Signaturvorlagen bleiben erhalten.</p>
+            </details>
+          </div>
+        </section>
+
+        <section class="note" aria-labelledby="lokal">
+          <h2 id="lokal">Deine Dokumente bleiben bei dir</h2>
+          <p>AfterScan verarbeitet Scans, erkannten Text und Signaturen auf deinem Gerät. Du brauchst kein Konto. Die App enthält keine Werbung und kein Tracking. Du bestimmst beim Teilen, wohin dein Dokument gelangt.</p>
+          <p><a href="privacy.html">Datenschutzerklärung lesen</a></p>
+        </section>
+
+        <section aria-labelledby="kontakt">
+          <h2 id="kontakt">Support kontaktieren</h2>
+          <p>Beschreibe kurz, welche Schritte zum Problem führen, was du erwartet hast und was passiert ist. Nenne möglichst das Gerätemodell, die iOS- oder iPadOS-Version und die App-Version mit Buildnummer. Die App-Version findest du unter „Über AfterScan“.</p>
+          <p><strong>Bitte sende keine vertraulichen Originaldokumente, vollständigen Ausweiskopien oder ungeschwärzten personenbezogenen Unterlagen.</strong> Prüfe vor dem Versand auch Bildschirmfotos auf sensible Angaben.</p>
+          <a class="action" href="mailto:kobalt-schwebt-5c@icloud.com">E-Mail an den Support</a>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bar wrap">
+    <a href="#oben">Nach oben ↑</a>
+    <nav aria-label="Hilfe und Rechtliches">
+      <a href="./">Hilfe</a>
+      <a href="privacy.html">Datenschutz</a>
+      <a href="impressum.html">Impressum</a>
+    </nav>
+  </footer>
 </body>
 </html>
